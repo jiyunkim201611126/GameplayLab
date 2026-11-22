@@ -4,7 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "ItemFragment.h"
-#include "Data/ClassType.h"
+#include "Inventory/Data/ClassType.h"
 #include "ItemFragment_Equippable.generated.h"
 
 /**

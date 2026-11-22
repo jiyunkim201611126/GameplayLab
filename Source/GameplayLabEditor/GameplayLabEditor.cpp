@@ -1,6 +1,6 @@
 // Copyright Epic Games, Inc. All Rights Reserved.
 
-#include "ItemDataParser/ItemTableToolMenu.h"
+#include "Inventory/ItemDataParser/ItemTableToolMenu.h"
 
 #include "Modules/ModuleManager.h"
 #include "Templates/UniquePtr.h"
