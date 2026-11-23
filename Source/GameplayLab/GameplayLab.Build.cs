@@ -20,7 +20,9 @@ public class GameplayLab : ModuleRules
 			"Slate",
 			"SlateCore",
 			"CommonUI",
-			"GameplayTags"
+			"GameplayTags",
+			"AIModule",
+			"NavigationSystem"
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] { });
