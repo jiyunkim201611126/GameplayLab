@@ -6,6 +6,8 @@
 #include "GameFramework/Character.h"
 #include "Vision2DCharacter.generated.h"
 
+class UVision2DSourceComponent;
+
 UCLASS()
 class GAMEPLAYLAB_API AVision2DCharacter : public ACharacter
 {
@@ -13,4 +15,8 @@ class GAMEPLAYLAB_API AVision2DCharacter : public ACharacter
 
 public:
 	AVision2DCharacter();
+	
+protected:
+	UPROPERTY(VisibleAnywhere)
+	TObjectPtr<UVision2DSourceComponent> Vision2DSourceComponent;
 };

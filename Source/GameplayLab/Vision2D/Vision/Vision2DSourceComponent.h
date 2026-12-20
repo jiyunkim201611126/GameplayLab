@@ -12,11 +12,10 @@ class GAMEPLAYLAB_API UVision2DSourceComponent : public UActorComponent
 	GENERATED_BODY()
 	
 public:
-	float GetVisionRadius() const;
-	
-protected:
 	virtual void BeginPlay() override;
 	virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
+	
+	float GetVisionRadius() const;
 	
 private:
 	UPROPERTY(EditDefaultsOnly, Category = "Vision", meta = (ClampMin = "0.0", Units = "cm"))
